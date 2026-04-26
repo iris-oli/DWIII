@@ -1,0 +1,101 @@
+# 🔗 Validador de Links (CLI em Node.js)
+
+## 📌 Descrição
+
+Este projeto consiste no desenvolvimento de uma ferramenta de linha de comando (CLI) em Node.js capaz de validar a conectividade de URLs.
+
+A aplicação recebe como entrada uma URL ou um arquivo contendo múltiplos links, realiza requisições HTTP e retorna mensagens claras e amigáveis ao usuário, substituindo os códigos de status HTTP.
+
+---
+
+## 🎯 Objetivo
+
+* Criar uma ferramenta CLI utilizando Node.js
+* Trabalhar com leitura de arquivos e entrada via terminal
+* Validar URLs utilizando requisições HTTP
+* Traduzir códigos de status HTTP para mensagens compreensíveis
+* Melhorar a experiência do usuário com saídas coloridas
+
+---
+
+## ⚙️ Tecnologias Utilizadas
+
+* Node.js
+* JavaScript (ES Modules)
+* node-fetch (requisições HTTP)
+* chalk (estilização de saída no terminal)
+
+---
+
+## 🚀 Como Executar
+
+### 1. Instalar dependências
+
+```bash
+npm install
+```
+
+### 2. Executar com uma URL
+
+```bash
+node cli.js https://www.google.com
+```
+
+### 3. Executar com arquivo de links
+
+```bash
+node cli.js links.txt
+```
+
+---
+
+## 📥 Entrada
+
+A aplicação aceita:
+
+* Uma URL direta
+* Um arquivo `.txt` ou `.md` contendo links
+
+Exemplo de arquivo:
+
+```
+https://www.google.com
+https://site-inexistente123.com
+```
+
+---
+
+## 🔄 Processamento
+
+* O arquivo `leitor.js` extrai URLs utilizando Expressões Regulares (RegEx)
+* O arquivo `httpValidacao.js` realiza requisições HTTP usando `fetch`
+* Os códigos de status são traduzidos em mensagens amigáveis
+
+---
+
+## 🛡️ Tratamento de Erros
+
+A aplicação utiliza blocos `try/catch` para tratar falhas como:
+
+* Erros de leitura de arquivo
+* Problemas de conexão
+* Domínios inexistentes
+
+Isso garante que o sistema não interrompa sua execução inesperadamente.
+
+---
+
+## 🧠 Conceitos Aplicados
+
+* Manipulação de argumentos com `process.argv`
+* Leitura de arquivos com `fs.promises`
+* Expressões Regulares (RegEx)
+* Programação assíncrona (async/await)
+* Modularização de código
+* Consumo de APIs HTTP
+
+---
+
+## 👩‍💻 Autora
+
+Íris Oliveira Santos
